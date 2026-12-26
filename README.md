@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm Maren Bwehfa 👋
 
-<!--
-**absalomAB/absalomAB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Microbiology Graduate | Bioinformatics & Genomics Enthusiast
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍🔬 About Me
+
+I am a Microbiology graduate with a growing interest in
+bioinformatics, genomics and computational biology.
+
+I am currently developing my computational skills through
+practical training in Bioinformatics and Genomics.
+
+- 🎓 B.Tech Microbiology (Second Class Upper)
+- 🧬 Bioinformatics and Genomics Intern
+- 🔬 Interested in microbial and molecular research
+- 🌍 Nigeria
+
+## 🔍 Research Interests
+
+- Microbial Genomics
+- Bioinformatics
+- Molecular Biology
+- Antimicrobial Resistance
+- Molecular Docking
+- Computational Drug Discovery
+
+## 📚 Currently Learning
+
+- NCBI BLAST
+- Biological Sequence Analysis
+- Molecular Docking
+- Post-Docking Analysis
+
+## 🎓 Academic Research
+
+**Final-Year Research Project:**
+
+Isolation and identification of microorganisms in
+street-vended masa sold in Bauchi metropolis.
+
+## 📂 Portfolio
+
+This GitHub profile documents my learning journey,
+research interests, practical exercises and future
+bioinformatics projects.
+
+---
+
+*Learning, researching and building in bioinformatics.*
