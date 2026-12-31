@@ -12,7 +12,7 @@ bioinformatics, genomics and computational biology.
 I am currently developing my computational skills through
 practical training in Bioinformatics and Genomics.
 
-- 🎓 B.Tech Microbiology (Second Class Upper)
+- 🎓 B.Tech Applied Microbiology 
 - 🧬 Bioinformatics and Genomics Intern
 - 🔬 Interested in microbial and molecular research
 - 🌍 Nigeria
